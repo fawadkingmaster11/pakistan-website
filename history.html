@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistan Information - History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>History of Pakistan</h1>
+    <p>From ancient civilizations to modern times</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tourism.html">Tourism</a>
+    <a href="food.html">Food</a>
+    <a href="culture.html">Culture</a>
+    <a href="history.html">History</a>
+  </nav>
+
+  <div class="container">
+    <h2>Historical Journey</h2>
+    <p>Pakistan was founded in 1947. Its history includes the Indus Valley Civilization, Mughal era, and the independence movement.</p>
+
+    <!-- Slideshow -->
+    <div class="slideshow">
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Mohenjo-daro.jpg" alt="Mohenjo-daro">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Badshahi_Mosque_Lahore.jpg" alt="Badshahi Mosque">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Minar_e_Pakistan_Lahore.jpg" alt="Minar-e-Pakistan">
+      </div>
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </div>
+
+  <script src="slideshow.js"></script>
+</body>
+</html>

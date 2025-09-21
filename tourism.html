@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistan Information - Tourism</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Tourism in Pakistan</h1>
+    <p>Discover mountains, valleys, and historic landmarks</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tourism.html">Tourism</a>
+    <a href="food.html">Food</a>
+    <a href="culture.html">Culture</a>
+    <a href="history.html">History</a>
+  </nav>
+
+  <div class="container">
+    <h2>Natural Beauty</h2>
+    <p>Pakistan is home to the Himalayas, Karakoram, and the beautiful Hunza Valley. Tourists visit for trekking, history, and breathtaking landscapes.</p>
+
+    <!-- Slideshow -->
+    <div class="slideshow">
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/K2_2006b.jpg" alt="K2 Mountain">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Hunza_valley_view.jpg" alt="Hunza Valley">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Fairy_Meadows_and_Nanga_Parbat.jpg" alt="Fairy Meadows">
+      </div>
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </div>
+
+  <script src="slideshow.js"></script>
+</body>
+</html>

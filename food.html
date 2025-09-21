@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistan Information - Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Pakistani Food</h1>
+    <p>Delicious and full of flavor</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tourism.html">Tourism</a>
+    <a href="food.html">Food</a>
+    <a href="culture.html">Culture</a>
+    <a href="history.html">History</a>
+  </nav>
+
+  <div class="container">
+    <h2>Traditional Dishes</h2>
+    <p>Pakistani cuisine is full of spices and flavors, with dishes like Biryani, Nihari, and Seekh Kabab loved worldwide.</p>
+
+    <!-- Slideshow -->
+    <div class="slideshow">
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Biryani_of_Lahore.jpg" alt="Biryani">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Nihari_served_in_a_bowl.jpg" alt="Nihari">
+      </div>
+      <div class="slides fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Seekh_kebab.jpg" alt="Seekh Kabab">
+      </div>
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </div>
+
+  <script src="slideshow.js"></script>
+</body>
+</html>
